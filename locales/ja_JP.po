@@ -838,8 +838,12 @@ msgid "Remove Rigify prefixes"
 msgstr "Rigify接頭辞を削除"
 
 #. :src: bpy.types.MMD_TOOLS_APPEND_OT_rigify_derigger.remove_prefix
-msgid "Remove Rigify prefixes (DEF-)"
-msgstr "Rigifyボーン名につくDEF等の接頭辞を削除します"
+msgid ""
+"Remove Rigify prefixes (DEF-).\n"
+"Warning: it might break the mesh deformation"
+msgstr ""
+"Rigifyボーン名につくDEF等の接頭辞を削除します.\n"
+"警告: メッシュ変形が壊れる場合があります"
 
 #. :src: bpy.types.MMD_TOOLS_APPEND_OT_rigify_derigger.unlock_bones
 msgid "Unlock Bones"

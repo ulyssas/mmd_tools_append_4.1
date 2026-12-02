@@ -1115,9 +1115,9 @@ translations_tuple = (
         ("zh_HANS", "", (False, ())),
     ),
     (
-        ("*", "Remove Rigify prefixes (DEF-)"),
+        ("*", "Remove Rigify prefixes (DEF-).\nWarning: it might break the mesh deformation"),
         (("bpy.types.MMD_TOOLS_APPEND_OT_rigify_derigger.remove_prefix",), ()),
-        ("ja_JP", "Rigifyボーン名につくDEF等の接頭辞を削除します", (False, ())),
+        ("ja_JP", "Rigifyボーン名につくDEF等の接頭辞を削除します.\n警告: メッシュ変形が壊れる場合があります", (False, ())),
         ("zh_HANS", "", (False, ())),
     ),
     (

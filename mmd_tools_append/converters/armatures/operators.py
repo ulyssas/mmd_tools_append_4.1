@@ -420,7 +420,7 @@ class MMDRigifyDerigger(bpy.types.Operator):
 
     remove_constraints: bpy.props.BoolProperty(name="Remove Bone Constraints", default=True)
     remove_driver: bpy.props.BoolProperty(name="Remove all drivers in Armature", default=True)
-    remove_prefix: bpy.props.BoolProperty(name="Remove Rigify prefixes", description="Remove Rigify prefixes (DEF-)", default=True)
+    remove_prefix: bpy.props.BoolProperty(name="Remove Rigify prefixes", description="Remove Rigify prefixes (DEF-).\nWarning: it might break the mesh deformation", default=False)
     cleanup: bpy.props.BoolProperty(name="Fix Rigify Bone structure", description="Only works for Rigify", default=True)
     unlock_bones: bpy.props.BoolProperty(name="Unlock Bones", description="Unlock all bone transformations (translations, rotations, scales)", default=True)
 
